@@ -1,4 +1,4 @@
-# RLHF-Part1: End-to-End RLHF Pipeline — from Pretraining to PPO
+# Reinforcement Learning with Human Feebback (RLHF): End-to-End RLHF Pipeline — from Pretraining to PPO
 
 [![Python](https://img.shields.io/badge/Python-3.11-blue)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-%3E%3D1.13-orange)](https://pytorch.org/)
